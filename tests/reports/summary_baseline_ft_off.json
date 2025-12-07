@@ -1,0 +1,175 @@
+{
+    "metrics": {
+        "dropped_iterations": {
+            "count": 1,
+            "rate": 0.03223244554455643
+        },
+        "http_reqs": {
+            "count": 300,
+            "rate": 9.66973366336693
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 300,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.027920000000000004,
+            "min": 0,
+            "med": 0,
+            "max": 1.3212,
+            "p(90)": 0
+        },
+        "http_req_blocked": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.06296133333333333,
+            "min": 0,
+            "med": 0,
+            "max": 8.5912
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 11
+        },
+        "data_received": {
+            "count": 116270,
+            "rate": 3747.6664434655763
+        },
+        "iteration_duration": {
+            "avg": 1010.8574689999999,
+            "min": 1002.4238,
+            "med": 1009.0707,
+            "max": 1077.4501,
+            "p(90)": 1017.0606,
+            "p(95)": 1018.72586
+        },
+        "iterations": {
+            "count": 300,
+            "rate": 9.66973366336693
+        },
+        "checks": {
+            "passes": 1200,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_duration": {
+            "avg": 5.065385333333333,
+            "min": 1.839,
+            "med": 4.91785,
+            "max": 11.8465,
+            "p(90)": 7.518470000000002,
+            "p(95)": 8.13903,
+            "thresholds": {
+                "p(95)<500": false,
+                "p(99)<1000": false
+            }
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 0.9849,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.008775333333333333,
+            "min": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 8.13903,
+            "avg": 5.065385333333333,
+            "min": 1.839,
+            "med": 4.91785,
+            "max": 11.8465,
+            "p(90)": 7.518470000000002
+        },
+        "http_req_waiting": {
+            "p(95)": 7.998570000000001,
+            "avg": 4.949007333333335,
+            "min": 1.5602,
+            "med": 4.77865,
+            "max": 11.8465,
+            "p(90)": 7.32138
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0
+        },
+        "group_duration": {
+            "avg": 5.303983333333334,
+            "min": 2.0994,
+            "med": 5.0594,
+            "max": 15.9368,
+            "p(90)": 7.8546200000000015,
+            "p(95)": 8.456280000000001
+        },
+        "data_sent": {
+            "count": 62364,
+            "rate": 2010.1442339407174
+        },
+        "vus_max": {
+            "value": 11,
+            "min": 10,
+            "max": 11
+        },
+        "http_req_receiving": {
+            "avg": 0.10760266666666667,
+            "min": 0,
+            "med": 0,
+            "max": 0.8103,
+            "p(90)": 0.5484600000000001,
+            "p(95)": 0.6200900000000001
+        }
+    },
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "buyTicket with FT=OFF": {
+                "checks": {
+                    "status is 200": {
+                        "name": "status is 200",
+                        "path": "::buyTicket with FT=OFF::status is 200",
+                        "id": "2568986e3bf33a763d555b22daa039dc",
+                        "passes": 300,
+                        "fails": 0
+                    },
+                    "success flag is true": {
+                        "name": "success flag is true",
+                        "path": "::buyTicket with FT=OFF::success flag is true",
+                        "id": "f6fa0790b4347a64cffdbf24c40c4fea",
+                        "passes": 300,
+                        "fails": 0
+                    },
+                    "has transaction_id": {
+                        "name": "has transaction_id",
+                        "path": "::buyTicket with FT=OFF::has transaction_id",
+                        "id": "71100f464e90f9bc470ccae1c7ad1f34",
+                        "passes": 300,
+                        "fails": 0
+                    },
+                    "response time < 500ms": {
+                        "name": "response time < 500ms",
+                        "path": "::buyTicket with FT=OFF::response time < 500ms",
+                        "id": "a960b07c8da3474bb9564fdd58a540d6",
+                        "passes": 300,
+                        "fails": 0
+                    }
+                },
+                "name": "buyTicket with FT=OFF",
+                "path": "::buyTicket with FT=OFF",
+                "id": "cbee9a780091ad7e12c64c1647160ac4",
+                "groups": {}
+            }
+        },
+        "checks": {},
+        "name": ""
+    }
+}

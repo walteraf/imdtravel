@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  mocks:
+    build: ./tests/mocks/api
+    container_name: mocks
+    ports:
+      - "8081:8081"
+      - "8082:8082"
+      - "8083:8083"
+    environment:
+      - AIRLINES_PORT=:8081
+      - EXCHANGE_PORT=:8082
+      - FIDELITY_PORT=:8083
+    networks:
+      - test-network
+
+  imdtravel:
+    build: ./imdtravel
+    container_name: imdtravel
+    ports:
+      - "8080:8080"
+    environment:
+      - AIRLINESHUB_URL=http://mocks:8081
+      - EXCHANGE_URL=http://mocks:8082
+      - FIDELITY_URL=http://mocks:8083
+    depends_on:
+      - mocks
+    networks:
+      - test-network
+
+networks:
+  test-network:
+    driver: bridge

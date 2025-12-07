@@ -1,0 +1,161 @@
+{
+    "metrics": {
+        "checks": {
+            "passes": 5994,
+            "fails": 0,
+            "value": 1
+        },
+        "data_sent": {
+            "count": 644067,
+            "rate": 12749.385063039734
+        },
+        "iteration_duration": {
+            "min": 502.0648,
+            "med": 511.54,
+            "max": 567.5303,
+            "p(90)": 514.56314,
+            "p(95)": 515.31406,
+            "avg": 510.7982130463808
+        },
+        "dropped_iterations": {
+            "count": 3,
+            "rate": 0.05938536703342852
+        },
+        "group_duration": {
+            "p(90)": 5.3552,
+            "p(95)": 5.7635,
+            "avg": 3.864290690690685,
+            "min": 1.3536,
+            "med": 3.6235,
+            "max": 46.7392
+        },
+        "data_received": {
+            "count": 1161821,
+            "rate": 22998.38883738165
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 2997,
+            "thresholds": {
+                "rate<0.10": false
+            },
+            "value": 0
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 51
+        },
+        "iterations": {
+            "count": 2997,
+            "rate": 59.32598166639509
+        },
+        "http_reqs": {
+            "count": 2997,
+            "rate": 59.32598166639509
+        },
+        "http_req_receiving": {
+            "max": 3.3824,
+            "p(90)": 0.54154,
+            "p(95)": 0.5816399999999999,
+            "avg": 0.09273820487153818,
+            "min": 0,
+            "med": 0
+        },
+        "vus_max": {
+            "value": 53,
+            "min": 50,
+            "max": 53
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 0.7817,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.009675008341675007,
+            "min": 0
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_waiting": {
+            "med": 3.4174,
+            "max": 45.4356,
+            "p(90)": 5.02282,
+            "p(95)": 5.42272,
+            "avg": 3.60583566900234,
+            "min": 1.0384
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 3.4927,
+            "max": 45.4356,
+            "p(90)": 5.1755,
+            "p(95)": 5.5373199999999985,
+            "avg": 3.708248882215547,
+            "min": 1.0502
+        },
+        "http_req_blocked": {
+            "avg": 0.021455221888555226,
+            "min": 0,
+            "med": 0,
+            "max": 18.6796,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_connecting": {
+            "max": 17.6802,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.018299332665999334,
+            "min": 0,
+            "med": 0
+        },
+        "http_req_duration": {
+            "min": 1.0502,
+            "med": 3.4927,
+            "max": 45.4356,
+            "p(90)": 5.1755,
+            "p(95)": 5.5373199999999985,
+            "avg": 3.708248882215547,
+            "thresholds": {
+                "p(95)<1000": false,
+                "p(99)<2000": false
+            }
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "buyTicket stress test": {
+                "checks": {
+                    "status is 200 or 503": {
+                        "passes": 2997,
+                        "fails": 0,
+                        "name": "status is 200 or 503",
+                        "path": "::buyTicket stress test::status is 200 or 503",
+                        "id": "8d7855fca2ca4e588da315b026d0c1f2"
+                    },
+                    "response time < 2000ms": {
+                        "name": "response time < 2000ms",
+                        "path": "::buyTicket stress test::response time < 2000ms",
+                        "id": "ca943c4790f1d181e90801a4b9d3914a",
+                        "passes": 2997,
+                        "fails": 0
+                    }
+                },
+                "name": "buyTicket stress test",
+                "path": "::buyTicket stress test",
+                "id": "265e157b105a680136056ec03ef28f16",
+                "groups": {}
+            }
+        },
+        "checks": {}
+    }
+}
