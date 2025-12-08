@@ -5,8 +5,7 @@ Desenvolvido por:
 * André Luiz de Sena Liberato
 * Pedro de Andrade Cursino
 
-Este projeto é a implementação da versão "Baseline" + "COMFALHAS" + TOLERANTE do sistema IMDTravel, um sistema de microsserviços para compra de passagens aéreas.
-O objetivo é implementar a versão básica do sistema, com foco na comunicação entre os serviços via API REST e na execução de cada serviço em contêineres Docker distintos.
+Este projeto é a implementação da versão "Baseline" + "COMFALHAS" + TOLERANTE do sistema IMDTravel + suíte de testes usando K6, um sistema de microsserviços para compra de passagens aéreas.
 
 ## Versões do Sistema
 
@@ -18,6 +17,15 @@ Sistema com simulação de falhas implementadas
 
 ### TOLERANTE (Parte 3)
 Sistema com mecanismos de tolerância a falhas
+
+### TESTES DE DESEMPENHO E DISPONIBILIDADE (Parte 4)
+Suíte completa de testes implementados com k6 (Grafana k6) para avaliar:
+- **Load Testing:** Comportamento sob carga esperada (50 VUs)
+- **Stress Testing:** Identificação do ponto de ruptura (até 300 VUs)
+- **Availability Testing:** Medição de disponibilidade, MTBF e MTTR (15 minutos)
+- **Comparação FT ON/OFF:** Efetividade dos mecanismos de tolerância a falhas
+
+📁 **Localização:** [`tests/`](./tests/) - [Ver documentação completa](./tests/readme.md)
 
 ## 🏛️ Arquitetura do Sistema
 
