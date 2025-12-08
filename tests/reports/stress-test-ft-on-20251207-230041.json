@@ -1,0 +1,216 @@
+{
+    "metrics": {
+        "iteration_duration": {
+            "p(90)": 8023.521737,
+            "p(95)": 8173.281479499999,
+            "p(99)": 13681.29336876,
+            "min": 204.581656,
+            "avg": 3804.7229296249857,
+            "med": 2513.340208,
+            "max": 22145.731259
+        },
+        "error_rate": {
+            "passes": 24,
+            "fails": 347,
+            "value": 0.0646900269541779
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "min": 0,
+            "avg": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_connecting": {
+            "max": 25.968735,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0.09591749999999995,
+            "min": 0,
+            "avg": 0.0031952458651399503,
+            "med": 0
+        },
+        "http_req_failed": {
+            "fails": 348,
+            "passes": 18516,
+            "value": 0.9815521628498728
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 300
+        },
+        "pending_bonus": {
+            "count": 5,
+            "rate": 0.011795455102254875
+        },
+        "critical_failures": {
+            "count": 24,
+            "rate": 0.0566181844908234
+        },
+        "http_req_blocked": {
+            "max": 26.017866,
+            "p(90)": 0.00556,
+            "p(95)": 0.006772849999999999,
+            "p(99)": 0.14026489999999983,
+            "min": 0.001683,
+            "avg": 0.008088031329516524,
+            "med": 0.003927
+        },
+        "successful_purchases": {
+            "count": 347,
+            "rate": 0.8186045840964883
+        },
+        "http_req_sending": {
+            "min": 0.006522,
+            "avg": 0.016308604166666737,
+            "med": 0.015199,
+            "max": 0.802929,
+            "p(90)": 0.022529000000000007,
+            "p(95)": 0.02638985,
+            "p(99)": 0.04175389999999993
+        },
+        "vus_max": {
+            "value": 300,
+            "min": 300,
+            "max": 300
+        },
+        "retry_attempts_detected": {
+            "count": 52,
+            "rate": 0.1226727330634507
+        },
+        "data_sent": {
+            "rate": 8756.976536097285,
+            "count": 3712013
+        },
+        "data_received": {
+            "count": 5203618,
+            "rate": 12275.80849765706
+        },
+        "graceful_failures_503": {
+            "count": 18492,
+            "rate": 43.62431115017943
+        },
+        "purchase_duration": {
+            "avg": 3353.572390393893,
+            "med": 2002,
+            "max": 21506,
+            "p(90)": 7503,
+            "p(95)": 7504,
+            "p(99)": 13005,
+            "min": 1
+        },
+        "http_req_duration": {
+            "min": 0.459458,
+            "avg": 3353.316538392979,
+            "med": 2001.6551445,
+            "max": 21505.789543,
+            "p(90)": 7502.8915136000005,
+            "p(95)": 7503.7450732,
+            "p(99)": 13005.156133389999
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 16504.884245,
+            "p(90)": 5502.5902823999995,
+            "p(95)": 5503.595216549999,
+            "p(99)": 11004.26232067,
+            "min": 0.459458,
+            "avg": 1101.494887672413,
+            "med": 1.4600855
+        },
+        "processed_bonus": {
+            "count": 342,
+            "rate": 0.8068091289942334
+        },
+        "http_reqs": {
+            "count": 18864,
+            "rate": 44.50189300978719
+        },
+        "failed_purchases": {
+            "count": 24,
+            "rate": 0.0566181844908234
+        },
+        "http_req_waiting": {
+            "p(95)": 7503.6754617999995,
+            "p(99)": 13005.08824316,
+            "min": 0.375822,
+            "avg": 3353.2602079184626,
+            "med": 2001.5971555,
+            "max": 21505.725053,
+            "p(90)": 7502.830744
+        },
+        "http_req_receiving": {
+            "p(95)": 0.06979864999999999,
+            "p(99)": 0.09037452999999993,
+            "min": 0.012273,
+            "avg": 0.04002187033502927,
+            "med": 0.035266,
+            "max": 0.912754,
+            "p(90)": 0.060052
+        },
+        "checks": {
+            "passes": 75727,
+            "fails": 48,
+            "value": 0.9993665456944902
+        },
+        "iterations": {
+            "count": 18863,
+            "rate": 44.49953391876674
+        }
+    },
+    "setup_data": {
+        "startTime": "2025-12-08T02:25:06.043Z"
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "status is 200 or 503": {
+                    "name": "status is 200 or 503",
+                    "path": "::status is 200 or 503",
+                    "id": "9158419957bbc07d723ad901a3da8b58",
+                    "passes": 18839,
+                    "fails": 24
+                },
+                "has response body": {
+                    "path": "::has response body",
+                    "id": "1514b1467f95f95e2104aaea04d69846",
+                    "passes": 18863,
+                    "fails": 0,
+                    "name": "has response body"
+                },
+                "response time < 20s": {
+                    "name": "response time < 20s",
+                    "path": "::response time < 20s",
+                    "id": "a947841651e8d54d172821742253b7e7",
+                    "passes": 18839,
+                    "fails": 24
+                },
+                "has transaction_id": {
+                    "name": "has transaction_id",
+                    "path": "::has transaction_id",
+                    "id": "ac882f7dced8dab4c280118dfed24f6b",
+                    "passes": 347,
+                    "fails": 0
+                },
+                "has valid bonus_status": {
+                    "name": "has valid bonus_status",
+                    "path": "::has valid bonus_status",
+                    "id": "f7af2d8688da07a46c683721bf2e545e",
+                    "passes": 347,
+                    "fails": 0
+                },
+                "has error message": {
+                    "name": "has error message",
+                    "path": "::has error message",
+                    "id": "7c65db1f966b4ea93db23ed52890a50a",
+                    "passes": 18492,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}
